@@ -3,7 +3,7 @@ import React from 'react'
 const App = () => {
   return (
     <>
-    <div className='flex justify-between items-center mx-auto max-w-[1220px]'>
+    <div className='flex justify-between items-center mx-auto max-w-[1220px] mt-5'>
       <a href='/'>
         <img src='src/assets/Logo.png' alt='Logo'/>
       </a>
